@@ -101,7 +101,7 @@ jobs:
       - name: Lint the shell templates
         env:
           # renovate: datasource=go depName=mvdan.cc/sh/v3
-          SHFMT_VERSION: v3.14.1
+          SHFMT_VERSION: v3.15.0
         run: |
           set -euo pipefail
           go install "mvdan.cc/sh/v3/cmd/shfmt@${SHFMT_VERSION}"
