@@ -113,7 +113,7 @@ jobs:
       - name: Validate the Renovate config template
         env:
           # renovate: datasource=npm depName=renovate
-          RENOVATE_VERSION: 45.45.3
+          RENOVATE_VERSION: 45.47.3
         run: |
           set -euo pipefail
           npx --yes --package "renovate@${RENOVATE_VERSION}" -- \
